@@ -38,3 +38,6 @@ com.practice.task
 ## 💻 Technologies Used
 - Java
 - Eclipse IDE
+
+## 📌 Project Type
+Core Java Project
